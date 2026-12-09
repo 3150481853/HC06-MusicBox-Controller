@@ -75,9 +75,9 @@
   <rect x="96" y="514" width="30" height="22" rx="7" class="chip"/><text x="111" y="529" class="chiptext">1</text>
   <rect x="130" y="514" width="30" height="22" rx="7" class="chip"/><text x="145" y="529" class="chiptext">2</text>
   <rect x="164" y="514" width="30" height="22" rx="7" class="chip"/><text x="179" y="529" class="chiptext">3</text>
-  <text x="206" y="528" class="lbl">灯效</text>
-  <rect x="244" y="514" width="28" height="22" rx="7" class="chip"/><text x="258" y="529" class="chiptext">流水</text>
-  <rect x="276" y="514" width="28" height="22" rx="7" class="chip"/><text x="290" y="529" class="chiptext">音条</text>
+  <text x="200" y="528" class="lbl">灯效</text>
+  <rect x="234" y="514" width="36" height="22" rx="7" class="chip"/><text x="252" y="529" class="chiptext">流水</text>
+  <rect x="274" y="514" width="36" height="22" rx="7" class="chip"/><text x="292" y="529" class="chiptext">音条</text>
 
   <text x="50" y="556" class="lbl">亮度</text>
   <rect x="88" y="542" width="26" height="22" rx="7" class="chip"/><text x="101" y="557" class="chiptext">−</text>
